@@ -1,13 +1,3 @@
-<div align="center">
-  <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
-# FitTrack AI
-
-An AI-powered fitness coach that personalizes workouts, tracks nutrition, and keeps your goals front and center with a clean, dashboard-style UI.
-
-**AI Studio app:** https://ai.studio/apps/drive/1CiTqSU_nBnFCr0ahzSa7UUJWN7-716QO
-
 ## Highlights
 - Personal onboarding that captures name, age, body stats, activity level, and goal, then persists to localStorage.
 - AI coach insights (Gemini 2.5 Flash) that summarize your recent activity in two motivating sentences.
@@ -50,8 +40,8 @@ An AI-powered fitness coach that personalizes workouts, tracks nutrition, and ke
 - All profile data is stored in `localStorage`; clearing it removes your onboarding progress.
 
 ## Project Structure
-- `App.tsx` — navigation and view switching
-- `components/` — `Onboarding`, `Dashboard`, `WorkoutTracker`, `NutritionTracker`, shared layout
-- `services/geminiService.ts` — Gemini calls and JSON schema responses
-- `types.ts` — shared TypeScript types
-- `index.html` — Tailwind CDN + font imports
+- `App.tsx` â€” navigation and view switching
+- `components/` â€” `Onboarding`, `Dashboard`, `WorkoutTracker`, `NutritionTracker`, shared layout
+- `services/geminiService.ts` â€” Gemini calls and JSON schema responses
+- `types.ts` â€” shared TypeScript types
+- `index.html` â€” Tailwind CDN + font imports
